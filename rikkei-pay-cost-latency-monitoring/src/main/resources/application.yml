@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: rikkei-pay-cost-latency-monitoring
+
+server:
+  port: 8082
+
+langfuse:
+  public-key: ${LANGFUSE_PUBLIC_KEY:pk-lf-default-public-key-rikkeipay}
+  secret-key: ${LANGFUSE_SECRET_KEY:sk-lf-default-secret-key-rikkeipay}
+  host: ${LANGFUSE_HOST:https://cloud.langfuse.com}
